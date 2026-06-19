@@ -1,0 +1,74 @@
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #d7d7d7;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.left-section {
+  width: 70%;
+}
+
+.right-section {
+  text-align: center;
+}
+
+.dish-name {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.description {
+  color: #666666;
+  line-height: 1.5;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 140px;
+  background: green;
+  color: white;
+  border-radius: 25px;
+  padding: 10px;
+  margin-top: 15px;
+}
+
+.counter button {
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.custom {
+  color: blue;
+  font-weight: 500;
+}
+
+.not {
+  color: red;
+  font-weight: bold;
+}
+
+.calories {
+  color: orange;
+  font-weight: bold;
+}
+
+.dish-image {
+  width: 160px;
+  height: 140px;
+  border-radius: 10px;
+  object-fit: cover;
+}

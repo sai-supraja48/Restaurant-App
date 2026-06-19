@@ -1,0 +1,39 @@
+.cart-container {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.cart-content {
+  padding: 20px;
+}
+
+.remove-all-btn {
+  border: none;
+  background-color: #ff0b37;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.cart-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.empty-cart-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.empty-cart-image {
+  width: 300px;
+}
+
+.empty-cart-heading {
+  font-size: 24px;
+  color: #334155;
+}

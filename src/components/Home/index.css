@@ -1,0 +1,27 @@
+.home-container {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.tabs-container {
+  display: flex;
+  overflow-x: auto;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  border-bottom: 1px solid #d7d7d7;
+}
+
+.tab-button {
+  border: none;
+  background: transparent;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.dishes-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}

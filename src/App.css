@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.tabs-container {
+  display: flex;
+  overflow-x: auto;
+  border-bottom: 1px solid #d7d7d7;
+  padding: 10px;
+}
+
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px;
+  border: 1px solid #d7d7d7;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.dish-card img {
+  width: 140px;
+  height: 140px;
+  border-radius: 10px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  background: green;
+  color: white;
+  width: 120px;
+  justify-content: space-around;
+  border-radius: 25px;
+  padding: 8px;
+  margin-top: 15px;
+}
+
+.counter button {
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.custom {
+  color: blue;
+}
+
+.not {
+  color: red;
+}

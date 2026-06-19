@@ -1,0 +1,15 @@
+.tab-item {
+  list-style-type: none;
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.active-tab {
+  color: red;
+  border-bottom: 2px solid red;
+}
